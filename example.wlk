@@ -38,8 +38,9 @@ object puenteDeBrooklyn {
     return 150
     } 
   method dejaPasar(mensajero) {
-    mensajero.peso() <= 1000
+    return mensajero.peso() <= 1000
     } 
+    
 }
 
 object jeanGray {
@@ -69,12 +70,16 @@ object saraConnor {
   var pesoPropio = 70 
   var vehiculo = moto // Vehículo inicial 
 
-  method pesoPropio(_peso) { pesoPropio = _peso }
-  method vehiculo(_vehiculo) { vehiculo = _vehiculo }
+  method pesoPropio(_peso) { 
+    pesoPropio = _peso
+     }
+  method vehiculo(_vehiculo) { 
+    vehiculo = _vehiculo
+     }
 
   
   method peso() {
-    pesoPropio + vehiculo.peso()
+   return pesoPropio + vehiculo.peso()
   } 
   method puedeLlamar() = false
 }
